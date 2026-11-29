@@ -1,0 +1,5 @@
+operation,n,list_seconds,deque_or_ll_seconds,speedup
+queue,10000,0.004663,0.000325,14.34
+prepend,10000,0.015404,0.001137,13.55
+queue,100000,0.576931,0.003201,180.25
+prepend,100000,1.140518,0.009205,123.90
