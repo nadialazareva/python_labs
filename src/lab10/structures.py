@@ -1,5 +1,6 @@
 from collections import deque
 
+#--------------------------СТЕК------------------------------------
 
 def stack_push(st: list, item) -> None:
     '''Добавить элемент на вершину стека'''
@@ -7,7 +8,7 @@ def stack_push(st: list, item) -> None:
 
 
 def stack_pop(st: list):
-    '''Снять верхний элемент стека'''
+    '''Снять верхний элемент стека и вернуть его'''
     if not st:
         raise IndexError('Стек пустой')
     return st.pop()
@@ -22,6 +23,7 @@ def stack_is_empty(st: list) -> bool:
     '''Проверить пустоту стека'''
     return not st
 
+#---------------------------ОЧЕРЕДЬ--------------------------------
 
 def queue_enqueue(q: deque, item) -> None:
     '''Добавить элемент в конец очереди'''
@@ -29,7 +31,7 @@ def queue_enqueue(q: deque, item) -> None:
 
 
 def queue_dequeue(q: deque):
-    '''Снять первый элемент очереди'''
+    '''Снять первый элемент очереди и вернуть его'''
     if not q:
         raise IndexError('Очередь пустая')
     return q.popleft()
@@ -44,6 +46,7 @@ def queue_is_empty(q: deque) -> bool:
     '''Проверить пустоту очереди'''
     return not q
 
+#---------------------------Проверка скобок---------------------------
 
 def is_balanced(s: str) -> bool:
     '''Проверить скобки через стек'''
