@@ -10,7 +10,7 @@ def ll_prepend(head: Node | None, value) -> Node:
 
 
 def ll_from_list(values: list) -> Node | None:
-    '''Собрать связный список из обычного списка с сохранением порядка'''
+    '''Собрать связный список из обычного списка с сохранением порядка. O(n)'''
     head = None
     for value in reversed(values):
         head = ll_prepend(head, value)
@@ -18,7 +18,7 @@ def ll_from_list(values: list) -> Node | None:
 
 
 def ll_to_list(head: Node | None) -> list:
-    '''Вернуть значения узлов от головы к хвосту обычным списком'''
+    '''Вернуть значения узлов от головы к хвосту обычным списком. O(n)'''
     values = []
     current = head
     while current is not None:
@@ -51,7 +51,7 @@ def ll_append(head: Node | None, value) -> Node:
 
 def ll_insert(head: Node | None, idx: int, value) -> Node:
     '''Вставить элемент, чтобы он оказался на позиции idx, и вернуть голову
-    Индекс от нуля и до длины
+    Индекс от нуля и до длины. O(n)
     '''
     if idx<0 or idx>ll_length(head):
         raise IndexError(f'Индекс {idx} вне диапазона для списка длины {ll_length(head)}')
@@ -74,7 +74,7 @@ def ll_insert(head: Node | None, idx: int, value) -> Node:
 
 def ll_remove(head: Node | None, value) -> Node | None:
     '''Удалить первое вхождение value и вернуть голову
-    Если удаляемый элемент - сама голова, то новой головой становится след. узел
+    Если удаляемый элемент - сама голова, то новой головой становится след. узел. O(n).
     '''
     if head is None:
         raise ValueError('Значение не найдено')
@@ -93,7 +93,7 @@ def ll_remove(head: Node | None, value) -> Node | None:
 
 def ll_reverse(head: Node | None) -> Node | None:
     '''Разворачивает список на месте(без копий)
-    Возвращает новую голову(бывший последний узел)
+    Возвращает новую голову(бывший последний узел). O(n)
     '''
     prev = None #предыдущий
     cur = head #текущий ставим на старую голову

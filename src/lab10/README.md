@@ -116,13 +116,13 @@ class Node:
         self.next = next
 ```
 
-**ll_prepend(head: Node | None, value) -> Node** - создает новый узел и ставит его перед текущей головой(первым элементом). Сложность O(n).
+**ll_prepend(head: Node | None, value) -> Node** - создает новый узел и ставит его перед текущей головой(первым элементом). Сложность O(1).
 ```python
 def ll_prepend(head: Node | None, value) -> Node:
     return Node(value, head)
 ```
 
-**ll_from_list(values: list) -> Node | None** - собирает связный список из обычного списка и возвращает голову; из пустого списка получается `None`.
+**ll_from_list(values: list) -> Node | None** - собирает связный список из обычного списка и возвращает голову; из пустого списка получается `None`. Сложность O(n).
 ```python
 def ll_from_list(values: list) -> Node | None:
     head = None
@@ -131,7 +131,7 @@ def ll_from_list(values: list) -> Node | None:
     return head
 ```
 
-**ll_to_list(head: Node | None) -> list** - превращает связный список обратно в обычный список.
+**ll_to_list(head: Node | None) -> list** - превращает связный список обратно в обычный список. Сложность O(n).
 ```python
 def ll_to_list(head: Node | None) -> list:
     values = []
@@ -142,7 +142,7 @@ def ll_to_list(head: Node | None) -> list:
     return values
 ```
 
-**ll_length(head: Node | None) -> int** - считает узлы проходом от головы.
+**ll_length(head: Node | None) -> int** - считает узлы проходом от головы. Сложность O(n).
 ```python
 def ll_length(head: Node | None) -> int:
     count = 0
@@ -166,7 +166,7 @@ def ll_append(head: Node | None, value) -> Node:
     return head
 ```
 
-**ll_insert(head: Node | None, idx: int, value) -> Node** - вставляет элемент на позицию `idx`; можно вставить в начало (`idx = 0`) и в конец (idx равен длине), при других индексах - `IndexError`.
+**ll_insert(head: Node | None, idx: int, value) -> Node** - вставляет элемент на позицию `idx`; можно вставить в начало (`idx = 0`) и в конец (idx равен длине), при других индексах - `IndexError`. Сложность O(n).
 ```python
 def ll_insert(head: Node | None, idx: int, value) -> Node:
 
@@ -189,7 +189,7 @@ def ll_insert(head: Node | None, idx: int, value) -> Node:
     return head
 ```
 
-**ll_remove(head: Node | None, value) -> Node | None** - удаляет первое вхождение значения; если такого значения нет - `ValueError`.
+**ll_remove(head: Node | None, value) -> Node | None** - удаляет первое вхождение значения; если такого значения нет - `ValueError`. Сложность O(n).
 ```python
 def ll_remove(head: Node | None, value) -> Node | None:
 
